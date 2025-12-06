@@ -1,0 +1,49 @@
+/* PAGE BACKGROUND */
+.about-page {
+  background: linear-gradient(120deg, #fff6fb, #fdf0ff, #ffe8f5);
+}
+
+/* HEADER SECTION */
+.about-header {
+  background: linear-gradient(135deg, #ff4b8b, #ff8f2b, #ffd738);
+  border-radius: 0 0 50px 50px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* MAIN CARDS */
+.about-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+}
+
+/* LIST STYLE */
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.about-list li {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  padding-left: 5px;
+}
+
+/* COMMUNITY SECTION */
+.about-community {
+  border-radius: 20px;
+  background: linear-gradient(140deg, #fff, #fff5fa, #ffe1f3);
+}
+
+.about-community-text {
+  font-size: 1.2rem;
+  color: #d1006c;
+  font-weight: 600;
+}

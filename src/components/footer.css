@@ -1,0 +1,93 @@
+/* -------------------------------------- */
+/* 🌈 Gradient Footer */
+/* -------------------------------------- */
+.colorful-footer {
+  background: linear-gradient(90deg, #6600ff, #ff0066, #ff9900);
+  background-size: 300% 300%;
+  animation: footerGradient 12s ease infinite;
+  color: white;
+  padding-top: 40px;
+}
+
+@keyframes footerGradient {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Brand Title */
+.footer-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-shadow: 0px 0px 8px rgba(255,255,255,0.8);
+}
+
+/* Text */
+.footer-text {
+  line-height: 1.6rem;
+}
+
+/* Social Icons */
+.social-icons span {
+  font-size: 1.7rem;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.social-icons span:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 10px rgba(255,255,255,0.9);
+}
+
+/* Headings */
+.footer-heading {
+  font-weight: bold;
+  text-shadow: 0px 0px 8px rgba(255,255,255,0.7);
+}
+
+/* Links */
+.footer-links li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links li a:hover {
+  text-shadow: 0px 0px 7px rgba(255,255,255,1);
+  transform: translateX(4px);
+}
+
+/* Input field */
+.footer-input {
+  border-radius: 20px 0 0 20px;
+  border: none;
+}
+
+/* Subscribe Button */
+.footer-btn {
+  background: white;
+  color: #6600ff;
+  border-radius: 0 20px 20px 0;
+  font-weight: bold;
+}
+
+.footer-btn:hover {
+  background: black;
+  color: white;
+}
+
+/* Divider line */
+.footer-line {
+  border-color: rgba(255,255,255,0.5);
+}
+
+/* Copyright */
+.footer-copy a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-copy a:hover {
+  text-shadow: 0 0 10px white;
+}

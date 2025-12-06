@@ -1,0 +1,55 @@
+.order-bg {
+  background: linear-gradient(120deg, #fff1f8, #fef6ff, #f7e7ff);
+  min-height: 100vh;
+}
+
+.order-card {
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.section-title {
+  color: #d1006c;
+  font-weight: 700;
+  border-left: 5px solid #d1006c;
+  padding-left: 10px;
+}
+
+.order-btn {
+  background: linear-gradient(135deg, #ff4b8b, #ff9800);
+  border: none;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.summary-card {
+  border-radius: 20px;
+}
+
+.summary-box {
+  background: #fceefe;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 0.95rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+.order-summary-details p {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.summary-card {
+  border-radius: 15px;
+}
+
+hr {
+  opacity: 0.3;
+}
